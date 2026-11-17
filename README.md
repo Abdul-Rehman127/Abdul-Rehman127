@@ -16,7 +16,7 @@
 ```text
 $ whoami
 Abdul Rehman — sophomore double-majoring in Computer Science & Cybersecurity (self-designed)
-             — Connecticut College, GPA 3.99/4.0, Founder's Scholar
+             — Connecticut College, GPA 3.966/4.0, Founder's Scholar
 
 $ cat interests.txt
 > software engineering   > application security   > iOS development
