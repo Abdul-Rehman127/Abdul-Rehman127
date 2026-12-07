@@ -15,7 +15,7 @@
 
 ```text
 $ whoami
-Abdul Rehman — sophomore double-majoring in Computer Science & Cybersecurity (self-designed)
+Abdul Rehman — sophomore majoring in Computer Science
              — Connecticut College, GPA 3.966/4.0, Founder's Scholar
 
 $ cat interests.txt
